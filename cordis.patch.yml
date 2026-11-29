@@ -1,0 +1,31 @@
+# dsh-ai-analyze bundle patch
+#
+# Inserts one Host row (session observation + same-origin HTTP API) and, through
+# the same package, one Client module (`dsh.client`, platform: web) that
+# registers the "AI 思考分析" page inside dsh-better-sidebar.
+#
+# Host config knobs (all optional):
+#
+#   minIntervalMs     8000   minimum gap between two analyses for one session
+#   minNewLines       2      new digest lines required before another analysis
+#   alwaysOn          false  keep analysing even when no sidebar tab is open
+#   watchWindowMs     20000  how long one sidebar poll keeps a session "watched"
+#   maxDigestLines    80     digest lines handed to the observer model
+#   language          zh     output language of the analysis (zh | en)
+#   style             plain  default output style (plain | professional);
+#                            the sidebar setting overrides it per session
+#   provider / model         override the model; empty = follow the session route
+#   maxTokens         900    response budget for one analysis
+#   timeoutMs         60000  one analysis call timeout
+#   enabled           true   master switch; false detaches the whole engine
+#
+- insert:
+    - id: dsh-ai-analyze
+      name: 'dsh-ai-analyze'
+      config:
+        minIntervalMs: 8000
+        minNewLines: 2
+        alwaysOn: false
+        maxDigestLines: 80
+        language: zh
+        style: plain

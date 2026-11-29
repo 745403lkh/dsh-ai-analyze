@@ -1,0 +1,67 @@
+{
+  "name": "dsh-ai-analyze",
+  "version": "1.0.0",
+  "description": "AI 思考分析：在 dsh-better-sidebar 中用另一个 AI 旁观当前会话，把它在做什么、在想什么与大致进度汇总成一段连贯旁白。",
+  "license": "MIT",
+  "author": "Akivelli",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-better-sidebar",
+    "observer",
+    "progress"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/745403lkh/dsh-ai-analyze.git"
+  },
+  "homepage": "https://github.com/745403lkh/dsh-ai-analyze#readme",
+  "bugs": {
+    "url": "https://github.com/745403lkh/dsh-ai-analyze/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "peerDependencies": {
+    "dsh-better-sidebar": ">=0.32.0"
+  },
+  "peerDependenciesMeta": {
+    "dsh-better-sidebar": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.2",
+    "node": ">=20"
+  }
+}

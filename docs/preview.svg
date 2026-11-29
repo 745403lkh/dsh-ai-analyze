@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="18" fill="#F6F8FD"/>
+
+  <!-- conversation column -->
+  <rect x="36" y="44" width="300" height="212" rx="14" fill="#FFFFFF" stroke="#E3E8F4" stroke-width="1.5"/>
+  <circle cx="58" cy="66" r="6" fill="#DCE4F6"/>
+  <rect x="74" y="61" width="96" height="9" rx="4.5" fill="#CDD7EB"/>
+  <rect x="196" y="61" width="118" height="9" rx="4.5" fill="#E6EBF6"/>
+
+  <rect x="58" y="88" width="212" height="46" rx="10" fill="#EEF2FC"/>
+  <rect x="72" y="101" width="160" height="7" rx="3.5" fill="#BFCBEA"/>
+  <rect x="72" y="114" width="118" height="7" rx="3.5" fill="#D3DCF1"/>
+
+  <rect x="130" y="148" width="170" height="54" rx="10" fill="#E7EDFD"/>
+  <rect x="144" y="162" width="128" height="7" rx="3.5" fill="#9FB2E6"/>
+  <rect x="144" y="175" width="96" height="7" rx="3.5" fill="#B9C7EE"/>
+  <rect x="144" y="188" width="78" height="7" rx="3.5" fill="#C8D3F2"/>
+
+  <rect x="58" y="214" width="140" height="26" rx="8" fill="#F0F3FA"/>
+  <rect x="70" y="223" width="52" height="7" rx="3.5" fill="#BFCBEA"/>
+  <rect x="130" y="223" width="54" height="7" rx="3.5" fill="#D3DCF1"/>
+
+  <!-- sidebar column -->
+  <rect x="364" y="36" width="240" height="228" rx="14" fill="#FFFFFF" stroke="#E3E8F4" stroke-width="1.5"/>
+
+  <!-- eye mark -->
+  <path d="M384 62C390.6 53.8 399 50 408 50C417 50 425.4 53.8 432 62C425.4 70.2 417 74 408 74C399 74 390.6 70.2 384 62Z" stroke="#4D6BFE" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="408" cy="62" r="4" fill="#4D6BFE"/>
+
+  <rect x="444" y="50" width="96" height="9" rx="4.5" fill="#CDD7EB"/>
+  <rect x="444" y="65" width="64" height="8" rx="4" fill="#E6EBF6"/>
+
+  <!-- progress gauge -->
+  <circle cx="558" cy="98" r="22" stroke="#E6EBF5" stroke-width="7" fill="none"/>
+  <circle cx="558" cy="98" r="22" stroke="#4D6BFE" stroke-width="7" fill="none" stroke-linecap="round"
+          stroke-dasharray="85.6 138.2" transform="rotate(-90 558 98)"/>
+
+  <!-- progress bar -->
+  <rect x="384" y="122" width="200" height="10" rx="5" fill="#EDF1F9"/>
+  <rect x="384" y="122" width="124" height="10" rx="5" fill="#4D6BFE"/>
+
+  <!-- section 1 -->
+  <rect x="384" y="150" width="62" height="8" rx="4" fill="#C9D3E8"/>
+  <rect x="384" y="166" width="196" height="7" rx="3.5" fill="#DDE4F2"/>
+  <rect x="384" y="179" width="152" height="7" rx="3.5" fill="#E7ECF7"/>
+
+  <!-- section 2 -->
+  <rect x="384" y="201" width="54" height="8" rx="4" fill="#C9D3E8"/>
+  <rect x="384" y="217" width="186" height="7" rx="3.5" fill="#DDE4F2"/>
+  <rect x="384" y="230" width="132" height="7" rx="3.5" fill="#E7ECF7"/>
+</svg>

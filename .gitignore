@@ -1,0 +1,16 @@
+# Local/temporary state
+node_modules/
+npm-cache/
+.tmp-*/
+*.log
+*-error.txt
+
+# Release outputs
+*.zip
+*.tgz
+
+# Editor / OS noise
+.vs/
+.idea/
+Thumbs.db
+Desktop.ini

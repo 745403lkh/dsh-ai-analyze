@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AI thought analysis",
+    "description": "Inside dsh-better-sidebar, a second AI summarizes the current conversation as one flowing narration that blends what it is doing with what it seems to be weighing, plus rough progress; every analysis is appended to an analysis log with its timestamp (collapsed to the latest entry by default; expand to scroll through all of them). Requires dsh-better-sidebar (dependency). While the page is visible it refreshes at the configured monitoring frequency (a millisecond value you can type; 0 means manual only via “Analyze now”). Settings also offer a plain/professional output style. Verdicts are model inferences and may be wrong.",
+    "detail": "docs/DETAIL.md"
+  }
+}
